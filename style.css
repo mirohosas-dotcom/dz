@@ -1,0 +1,50 @@
+body{
+    background-image: url("images/video-bg.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+.logo{
+    padding: 10px;
+    margin: 400px;
+    background-color: aqua;
+}
+.container{
+    height: 200px;
+    background-color: #151614;
+}
+.menu{
+    padding: 20px;
+    margin: 40px;
+    width: 200px;
+    height: 100px;
+    background-color: blueviolet;
+}
+.active{
+    background-color: rgb(107, 102, 102);
+}
+h1{
+    text-align: center;
+}
+a:hover{
+       background-color: aquamarine;
+}
+img:hover{
+        background-color: rgb(138, 141, 141);
+}
+.containers{
+    background-color: white;
+    height: 2000px;
+}
+.from{
+    height: 370px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+.containerss{
+    background-color: white;
+}
